@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json">
+<title>Deriv AI Trader</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><div class="eyebrow">ALGORITHMIC TRADING</div><h1>Deriv AI Trader</h1></div><span class="pill">DEMO MODE</span></header>
+<main>
+<section class="hero card"><div class="eyebrow">ACCOUNT OVERVIEW</div><div class="balance">R 10,000.00</div><div class="muted">Demo balance · Illustrative only</div><div class="stats"><div><small>Instrument</small><b>Volatility 10 Index</b></div><div><small>Risk per trade</small><b>1%</b></div></div></section>
+<section class="card"><div class="section-head"><h2>Trading controls</h2><span class="status"><i></i> Not connected</span></div>
+<label for="market">Market</label><select id="market"><option>Volatility 10 Index</option></select>
+<label for="strategy">Strategy</label><select id="strategy"><option>EMA + RSI</option></select>
+<label for="risk">Risk per trade</label><div class="risk-row"><input id="risk" type="range" min="0.25" max="2" step="0.25" value="1"><b id="riskValue">1%</b></div>
+<div class="notice">This prototype does not connect to Deriv or place trades. Signals below are examples until a verified market-data and execution connection is added.</div>
+<button id="analyse" class="primary">Run sample analysis</button>
+</section>
+<section class="card"><div class="section-head"><h2>Algorithm signal</h2><span class="pill" id="signalTag">WAIT</span></div><div class="signal" id="signal">No live market data</div><p class="muted" id="signalText">Run sample analysis to preview how the dashboard displays a signal.</p></section>
+<section class="card"><h2>System checklist</h2><ul class="checklist"><li><span class="pending"></span> App dashboard ready</li><li><span class="pending"></span> Live market data connection</li><li><span class="pending"></span> EMA + RSI validation</li><li><span class="pending"></span> MT5 demo execution bridge</li><li><span class="pending"></span> Automated risk safeguards</li></ul></section>
+</main>
+<footer>Deriv AI Trader · Development build 0.1 · No live trading</footer>
+<script src="app.js"></script>
+</body></html>
