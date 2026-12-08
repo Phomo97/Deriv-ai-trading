@@ -1,24 +1,6 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json">
-<title>Deriv AI Trader</title><link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header><div><div class="eyebrow">ALGORITHMIC TRADING</div><h1>Deriv AI Trader</h1></div><span class="pill">ANALYSIS ONLY</span></header>
-<main>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.json"><title>Deriv AI Trader</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div><div class="eyebrow">ALGORITHMIC TRADING</div><h1>Deriv AI Trader</h1></div><span class="pill">ANALYSIS ONLY</span></header><main>
 <section class="hero card"><div class="eyebrow">MARKET MONITOR</div><div class="balance" id="lastPrice">—</div><div class="muted" id="marketLine">Volatility 10 Index · Waiting for connection</div><div class="stats"><div><small>EMA 9 / EMA 21</small><b id="emaValues">—</b></div><div><small>RSI (14)</small><b id="rsiValue">—</b></div></div></section>
-<section class="card"><div class="section-head"><h2>Trading controls</h2><span class="status"><i id="statusDot"></i><span id="connectionStatus">Not connected</span></span></div>
-<label for="market">Market</label><select id="market"><option value="Volatility 10 Index">Volatility 10 Index</option></select>
-<label for="strategy">Strategy</label><select id="strategy"><option>EMA 9 / EMA 21 + RSI 14 (tick-based)</option></select>
-<label for="risk">Planned risk per trade</label><div class="risk-row"><input id="risk" type="range" min="0.25" max="2" step="0.25" value="1"><b id="riskValue">1%</b></div>
-<div class="notice">Market data only. This app does not log in, access your account, place orders, or connect to MT5. EMA/RSI are calculated from ticks, not 1-minute candles. Signals are experimental and are not financial advice.</div>
-<div class="actions"><button id="connect" class="primary">Connect live market data</button><button id="disconnect" class="secondary" disabled>Disconnect</button></div>
-</section>
-<section class="card"><div class="section-head"><h2>Algorithm signal</h2><span class="pill" id="signalTag">WAIT</span></div><div class="signal" id="signal">Waiting for market data</div><p class="muted" id="signalText">Connect to the public Deriv market-data feed. The app will identify the Volatility 10 symbol and analyse incoming prices.</p><div class="stats"><div><small>Ticks received</small><b id="tickCount">0</b></div><div><small>Last update</small><b id="lastUpdate">—</b></div></div></section>
-<section class="card"><h2>Development checklist</h2><ul class="checklist"><li><span class="done"></span> Android dashboard</li><li><span id="marketCheck" class="pending"></span> Live public market data</li><li><span id="algoCheck" class="pending"></span> EMA + RSI calculation</li><li><span class="pending"></span> MT5 demo execution bridge (separate)</li><li><span class="pending"></span> Automated risk safeguards</li></ul></section>
-</main>
-<footer>Deriv AI Trader · Build 0.2 · Analysis only · No trade execution</footer>
-<script src="app.js"></script>
-</body></html>
+<section class="card"><div class="section-head"><h2>Trading controls</h2><span class="status"><i id="statusDot"></i><span id="connectionStatus">Not connected</span></span></div><label>Market</label><select><option>Volatility 10 Index</option></select><label>Strategy</label><select><option>EMA 9 / EMA 21 + RSI 14 (tick-based)</option></select><label for="risk">Planned risk per trade</label><div class="risk-row"><input id="risk" type="range" min="0.25" max="2" step="0.25" value="1"><b id="riskValue">1%</b></div><div class="notice">Market data only. No account login, balance, MT5 connection or order execution. Indicators use ticks, not 1-minute candles. Signals are experimental, not trading recommendations.</div><div class="actions"><button id="connect" class="primary">Connect live market data</button><button id="disconnect" class="secondary" disabled>Disconnect</button></div></section>
+<section class="card"><div class="section-head"><h2>Algorithm signal</h2><span class="pill" id="signalTag">WAIT</span></div><div class="signal" id="signal">Waiting for market data</div><p class="muted" id="signalText">Connect to Deriv's public market-data feed.</p><div class="stats"><div><small>Ticks received</small><b id="tickCount">0</b></div><div><small>Last update</small><b id="lastUpdate">—</b></div></div><details class="diagnostic"><summary>Connection diagnostics</summary><pre id="diagnostic">No connection attempt yet.</pre></details></section>
+<section class="card"><h2>Development checklist</h2><ul class="checklist"><li><span class="done"></span> Android dashboard</li><li><span id="marketCheck" class="pending"></span> Live public market data</li><li><span id="algoCheck" class="pending"></span> EMA + RSI calculation</li><li><span class="pending"></span> MT5 demo execution bridge (separate)</li><li><span class="pending"></span> Automated risk safeguards</li></ul></section></main><footer>Deriv AI Trader · Build 0.2.1 · Analysis only · No trade execution</footer><script src="app.js"></script></body></html>
